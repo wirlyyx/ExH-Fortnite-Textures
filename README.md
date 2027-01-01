@@ -15,7 +15,7 @@
 ---
 
 <div align="center">
-  <img width="49%" alt="ExH preview 1" src="https://raw.githubusercontent.com/wirlyyx/cats/main/Untitled(1).png" />
+  <img width="49%" alt="ExH preview 1" src="https://raw.githubusercontent.com/wirlyyx/cats/main/Untitled%281%29.png" />
   <img width="49%" alt="ExH preview 2" src="https://raw.githubusercontent.com/wirlyyx/cats/main/Untitled.png" />
 </div>
 
