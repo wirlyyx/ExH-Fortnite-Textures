@@ -1,56 +1,76 @@
 <div align="center">
-  
-# 🎮 ExH for Fortnite Textures
 
-**Изменение и очистка файлов Fortnite**
+# Extra Helper for Fortnite Textures <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="45" alt="cat" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-ExH--Fortnite-181717?style=flat&logo=github)](https://github.com/yourusername/ExH-Fortnite-Textures)
-[![YouTube](https://img.shields.io/badge/YouTube-w1rlyy-FF0000?style=flat&logo=youtube)](https://www.youtube.com/@w1rlyy)
-[![Discord](https://img.shields.io/badge/Discord-ExO-5865F2?style=flat&logo=discord)](https://discord.com/invite/34eM8xvxGS)
+`FORTNITE TEXTURES · FILE OPTIMIZATION`
 
+[![GitHub](https://img.shields.io/badge/GitHub-ffffff?style=flat-square&logo=github&logoColor=000000&labelColor=000000)](https://github.com/wirlyyx/ExH-Fortnite-Textures)
+[![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
+[![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
 
-</div>
-
-
-
-<div align="center">
-  <img width="49%" alt="image" src="https://github.com/user-attachments/assets/d48c19f0-dd8b-4a62-b246-21d47d37aec2" />
-  <img width="49%" alt="image" src="https://github.com/user-attachments/assets/852f2b0e-65ef-42ed-80b9-9d42a788cf93" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/wirlyyx/ExH-Fortnite-Textures/releases/tag/v1">
-    <img src="https://img.shields.io/badge/СКАЧАТЬ-2ea44f?style=for-the-badge&logo=windows&logoColor=white&labelColor=2ea44f&color=2ea44f&scale=3" alt="Скачать" style="height: 35px;" />
-  </a>
-</div>
-
----
-<div align="center">
-  
-## 📌 О программе
-
-**ExH for Fortnite Textures** — это инструмент для изменения графики Fortnite, позволяющий:
-
-
-| Функция | Описание |
-|---------|----------|
-| 🧼 **Soap Textures** | Изменение текстур через NVIDIA Profile Inspector  |
-| 🧹 **Strip** | Замена текстур скинов на мыльные |
-| 🌍 **Delete Localization** | Удаление ненужных языковых пакетов |
-| 🗑️ **Delete .pak Files** | Очистка ненужных pak-файлов |
-| 💀 **Delete Trash Files** | Удаление мусорных файлов и кэша |
+![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&height=30&lines=FORTNITE+TEXTURE+TOOL;PERFORMANCE+OPTIMIZATION;CLEANUP+%26+TWEAKING)
 
 </div>
 
 ---
 
-## 📥 Установка
+<div align="center">
+  <img width="49%" alt="ExH preview 1" src="https://raw.githubusercontent.com/wirlyyx/cats/main/Untitled(1).png" />
+  <img width="49%" alt="ExH preview 2" src="https://raw.githubusercontent.com/wirlyyx/cats/main/Untitled.png" />
+</div>
 
-### Требования
-- Python 3.11+
-- Windows 10 / 11
-- Fortnite (Epic Games Launcher)
+<br>
 
-### Зависимости
+<div align="center">
+
+[![Download](https://img.shields.io/badge/СКАЧАТЬ-ffffff?style=for-the-badge&logo=windows&logoColor=ffffff&labelColor=000000)](https://github.com/wirlyyx/ExH-Fortnite-Textures/releases)
+
+</div>
+
+---
+
+**ExH for Fortnite Textures** — инструмент для изменения графики и очистки файлов Fortnite.
+
+◈ **Soap Textures** — изменение текстур через NVIDIA Profile Inspector<br>
+◈ **Strip** — замена текстур скинов на мыльные<br>
+◈ **Delete Localization** — удаление ненужных языковых пакетов<br>
+◈ **Delete .pak Files** — очистка ненужных pak-файлов<br>
+◈ **Delete Trash Files** — удаление мусорных файлов и кэша
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**Python**
+`3.11+`
+
+</td>
+<td align="center" width="33%">
+
+**ОС**
+`Windows 10 / 11`
+
+</td>
+<td align="center" width="33%">
+
+**Игра**
+`Fortnite (Epic Games)`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+**Установка зависимостей:**
+
 ```bash
 pip install -r requirements.txt
